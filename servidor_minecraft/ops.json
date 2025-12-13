@@ -1,0 +1,26 @@
+[
+  {
+    "uuid": "d85ff47d-547e-379f-bb16-6212ed7eb8a4",
+    "name": "LIGS_458",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "965735ac-9f49-3d44-bce3-ae2e1917cf57",
+    "name": "ligs_458",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "89040744-bbcb-35b0-8f6f-47b9c7fd389e",
+    "name": "ScryHoutt",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "d84d2f8b-4bbd-329e-953b-3960c4e6634a",
+    "name": "Bascap",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  }
+]

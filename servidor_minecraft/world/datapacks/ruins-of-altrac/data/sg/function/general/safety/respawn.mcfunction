@@ -1,0 +1,2 @@
+gamemode spectator
+tellraw @s [{"text": ""},{"text":"[!] ","color":"dark_red","bold": true},{"translate":"text.safety.respawn1"},{"translate":"text.safety.survival2","underlined": true,"color": "yellow","click_event": {"action":"suggest_command","command": "/function sg:general/safety/allow_bypass"},"hover_event":{"action":"show_text","value":[{"translate":"text.safety.survival3","italic":true,"color":"gray"}]}}]

@@ -1,0 +1,105 @@
+{
+  "message:revoke_all": {
+    "criteria": {
+      "input": "2025-12-13 01:20:55 +0000"
+    },
+    "done": true
+  },
+  "input:jump/disable": {
+    "criteria": {
+      "tick": "2025-12-13 01:20:55 +0000"
+    },
+    "done": true
+  },
+  "svm_ep:flora_visited_biome/plains": {
+    "criteria": {
+      "requirement": "2025-12-13 01:20:56 +0000"
+    },
+    "done": true
+  },
+  "svm_ep:died": {
+    "criteria": {
+      "requirement": "2025-12-13 01:23:22 +0000"
+    },
+    "done": true
+  },
+  "svm_ep:flora_visited_biome/ocean": {
+    "criteria": {
+      "requirement": "2025-12-13 01:49:41 +0000"
+    },
+    "done": true
+  },
+  "input:player_hurt_entity/tick": {
+    "criteria": {
+      "tick": "2025-12-13 02:21:54 +0000"
+    },
+    "done": true
+  },
+  "input:using_item/tick": {
+    "criteria": {
+      "tick": "2025-12-13 02:24:59 +0000"
+    },
+    "done": true
+  },
+  "input:sneak/tick": {
+    "criteria": {
+      "tick": "2025-12-13 02:41:11 +0000"
+    },
+    "done": true
+  },
+  "input:movement/backward/tick": {
+    "criteria": {
+      "tick": "2025-12-13 02:41:11 +0000"
+    },
+    "done": true
+  },
+  "input:inventory_changed/tick": {
+    "criteria": {
+      "tick": "2025-12-13 02:41:29 +0000"
+    },
+    "done": true
+  },
+  "input:inventory_changed/potential_equipment_change": {
+    "criteria": {
+      "tick": "2025-12-13 02:41:29 +0000"
+    },
+    "done": true
+  },
+  "input:entity_hurt_player/tick": {
+    "criteria": {
+      "tick": "2025-12-13 02:39:59 +0000"
+    },
+    "done": true
+  },
+  "input:movement/right/tick": {
+    "criteria": {
+      "tick": "2025-12-13 02:41:00 +0000"
+    },
+    "done": true
+  },
+  "input:movement/left/tick": {
+    "criteria": {
+      "tick": "2025-12-13 02:41:10 +0000"
+    },
+    "done": true
+  },
+  "input:jump/tick": {
+    "criteria": {
+      "tick": "2025-12-13 02:40:52 +0000"
+    },
+    "done": true
+  },
+  "input:sprint/tick": {
+    "criteria": {
+      "tick": "2025-12-13 02:41:10 +0000"
+    },
+    "done": true
+  },
+  "input:movement/forward/tick": {
+    "criteria": {
+      "tick": "2025-12-13 02:41:13 +0000"
+    },
+    "done": true
+  },
+  "DataVersion": 4556
+}
